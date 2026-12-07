@@ -1,7 +1,7 @@
 {
   "name": "agent-economy-escrow",
   "private": true,
-  "description": "Anchor escrow — escrow-protected, buyer-released settlement (devnet)",
+  "description": "Anchor escrow \u2014 escrow-protected, buyer-released settlement (devnet)",
   "scripts": {
     "build": "anchor build",
     "test": "anchor test",
