@@ -1,6 +1,5 @@
 # Editor
 .idea
-.vscode
 .DS_Store
 
 # Dependencies
@@ -18,8 +17,6 @@ target/
 test-ledger/
 
 # Secrets — students fill these in themselves
-.env
-.env.local
 *.key
 *.pem
 buyer-keypair.json
@@ -50,3 +47,4 @@ playwright/.cache/
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
+config.bat
