@@ -3,7 +3,7 @@
   "private": true,
   "description": "Anchor escrow \u2014 escrow-protected, buyer-released settlement (devnet)",
   "scripts": {
-    "build": "node init && anchor build",
+    "build": "anchor build",
     "test": "anchor test",
     "deploy": "anchor deploy --provider.cluster devnet"
   },

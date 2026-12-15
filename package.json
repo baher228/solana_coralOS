@@ -8,8 +8,8 @@
     "node": ">=20"
   },
   "scripts": {
-    "dev": "node init && node scripts/txodds.js",
-    "dev:demo": "node init && node scripts/txodds-demo.js",
+    "dev": "node scripts/txodds.js",
+    "dev:demo": "node scripts/txodds-demo.js",
     "coral:bus": "npm --prefix examples/txodds run coral:bus",
     "agent:demo-worker": "npm --prefix agents/demo-worker run dev",
     "agent:demo-worker:test": "npm --prefix agents/demo-worker run self-test"
